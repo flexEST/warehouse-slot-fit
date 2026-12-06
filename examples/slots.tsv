@@ -1,0 +1,4 @@
+slot_id	zone	volume_l	weight_kg
+C-A	chilled	65	35
+A-A	ambient	120	65
+A-B	ambient	70	20

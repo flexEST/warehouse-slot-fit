@@ -1,0 +1,7 @@
+lot_id	zones	volume_l	weight_kg	priority
+flex	ambient|chilled	55	15	2
+milk	chilled	60	30	2
+water	ambient	90	60	1
+spare	ambient	20	8	0
+equipment	ambient	140	5	3
+cream	freezer	25	10	2

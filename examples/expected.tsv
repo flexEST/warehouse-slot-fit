@@ -1,0 +1,7 @@
+lot_id	slot_id	status	reason	free_volume_l	free_weight_kg
+equipment		unplaced	LOT_EXCEEDS_SLOT		
+cream		unplaced	NO_COMPATIBLE_ZONE		
+milk	C-A	planned		5	5
+flex	A-B	planned		15	5
+water	A-A	planned		30	5
+spare		unplaced	NO_REMAINING_CAPACITY		
